@@ -13,7 +13,6 @@ class RegolaAffine(nn.Module):
     def forward(self, x):
         return self.w * x + self.b
 
-
 if __name__ == "__main__":
     model = RegolaAffine(w=2., b=3.)
     X = torch.tensor([[0.], [1.]])
